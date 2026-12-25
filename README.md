@@ -4,7 +4,7 @@ Klient Tibii na Windows 10/11 (64-bit). Tu leżą tylko gotowe paczki i pliki ak
 
 ## Pobieranie
 
-1. Wejdź w [najnowsze wydanie](https://github.com/godejro/cwel-klient/releases/latest) i kliknij link do pliku ZIP.
+1. Pobierz [CWEL-Klient.zip](https://github.com/godejro/cwel-klient/raw/paczki/CWEL-Klient.zip), zawsze najnowszą wersję.
 2. Rozpakuj go do własnego folderu, na przykład `C:\Gry\CWEL`.
 3. Uruchom `CWEL.exe`.
 
