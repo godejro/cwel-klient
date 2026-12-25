@@ -1,0 +1,18 @@
+{
+ "payload": "ewogImNoYW5uZWxzIjogewogICJzdGFibGUiOiB7CiAgICJieXRlcyI6IDE3OTEzLAogICAic2hhMjU2IjogIjJjM2E3OGRmNDdmMzNkNTE1YmMyN2RhOTNiN2JjM2MyNzA2NGQ4ZmUxZDJhYTEwNTgxNmYwYzllMzliOWVmZDUiLAogICAidmVyc2lvbiI6IDEKICB9CiB9LAogImV4cGlyZXMiOiAxODI5NzE0ODE0LAogInZlcnNpb24iOiAyCn0=",
+ "payloadType": "application/vnd.cwel.timestamp+json",
+ "signatures": [
+  {
+   "keyid": "484c9d9c2488c83a718e5232c537f55f6b085b23387eabd3513f869dfb3eb51c",
+   "sig": "/sDB6O/PynBkQtkV19GgfDrDN9KiYgQH31jA1az2+J33Aod6NwIP8x4avdV7pkoi+qNhEem4Tay/r0Cdn+zwXA=="
+  },
+  {
+   "keyid": "2b45b90c01bcd90b4cdd13c0dd6e6af5871da9e89346991bf2e1093fa4b42ddb",
+   "sig": "FbIjNCJGTr1ZthQftjVr5GeQIStTMwtFPadGkIXmw929rpIYKT+csuOOHZ2gqYCpOBnLgSYxbZv54iVTIBqTZQ=="
+  },
+  {
+   "keyid": "551d8c41d154b0d664bdda10457bd8eb4d3ad8a87392fc8a922cf6ef388ef396",
+   "sig": "goeXBjt+0hmCd1XSllQCCmcqk3tDyBIWg6HFzydbO0tW2exqysCkQ1/6EyfzJ+1eyuM2dXkSBHrRERd6RI1t4g=="
+  }
+ ]
+}
