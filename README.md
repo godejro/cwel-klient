@@ -1,16 +1,16 @@
 # Cwel Klient
 
-Klient Tibii na Windows 10/11 (64-bit). Tu leżą tylko gotowe paczki i pliki aktualizacji.
+A Tibia client for Windows 10/11 (64-bit). This repository holds only the ready packages and the update files.
 
-## Pobieranie
+## Download
 
-1. Pobierz [CWEL-Klient.zip](https://github.com/godejro/cwel-klient/raw/paczki/CWEL-Klient.zip), zawsze najnowszą wersję.
-2. Rozpakuj go do własnego folderu, na przykład `C:\Gry\CWEL`.
-3. Uruchom `CWEL.exe`.
+1. Download [CWEL-Klient.zip](https://github.com/godejro/cwel-klient/raw/paczki/CWEL-Klient.zip), always the newest version.
+2. Unpack it to a folder of its own, for example `C:\Games\CWEL`.
+3. Start `CWEL.exe`.
 
-Program nie zawiera grafik żadnego serwera. Przy dodawaniu serwera wskaż folder klienta tego serwera.
+The program contains no graphics of any server. When you add a server, select the client folder of that server.
 
-## Aktualizacje
+## Updates
 
-Przychodzą same: program sprawdza je po uruchomieniu, pobiera tylko zmienione pliki i sprawdza ich podpis.
-Gdy nowa wersja się nie uruchomi, wraca poprzednia. Ustawienia i zapamiętane logowania zostają.
+They come on their own: the program looks for them at the start, downloads only the changed files and checks their signature.
+When a new version does not start, the previous one comes back. Your settings and remembered logins stay.
