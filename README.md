@@ -1,3 +1,3 @@
-# Gotowe paczki Cwel Klienta
+# Ready packages of Cwel Klient
 
-Najnowsza: `CWEL-0.14.0-592285a3c4-win64.zip`, to samo co `CWEL-Klient.zip`. Rozpakuj i uruchom `CWEL.exe`. Suma kontrolna: `SHA256.txt`.
+The newest: `CWEL-0.15.0-11ce0553c0-win64.zip`, the same as `CWEL-Klient.zip`. Unpack it and start `CWEL.exe`. Checksums: `SHA256.txt`.
